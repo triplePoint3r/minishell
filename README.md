@@ -1,6 +1,6 @@
 # Minishell
 
-A custom Unix shell implementation written in C as part of the 42 School curriculum.
+A custom Unix shell implementation written in C.
 
 ## Description
 
